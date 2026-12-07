@@ -1,6 +1,6 @@
 /// @description Captura
 
-s_screen = sprite_create_from_surface(application_surface,0,0,1366,768,0,0,0,0);
+s_screen = sprite_create_from_surface(application_surface,0,0,1450,870,0,0,0,0);
 instance_deactivate_all(1);
 instance_activate_object(o_player);
 instance_activate_object(o_inter_mask); //o_player lo usa en su Step

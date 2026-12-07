@@ -162,7 +162,7 @@ switch(ori)
 		image_xscale = 1;
 		
 		o_inter_mask.x = x;
-		o_inter_mask.y = y - 33;
+		o_inter_mask.y = y - 40;
 	break;
 	
 	case 180:
@@ -214,7 +214,7 @@ switch(ori)
 		image_xscale = 1;
 		
 		o_inter_mask.x = x;
-		o_inter_mask.y = y + 53;
+		o_inter_mask.y = y + 70;
 	break;
 }
 

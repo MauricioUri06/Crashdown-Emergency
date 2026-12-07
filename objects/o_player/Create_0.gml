@@ -3,8 +3,7 @@
 hp_max = 50;
 hp = hp_max;
 
-keys= 0;
-
+has_charge = 0;
 // Ataque ----------------------------
 
 att = 0;

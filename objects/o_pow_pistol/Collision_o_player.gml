@@ -9,7 +9,7 @@ other.move = 0;
 other.dir_mov = -1;
 other.speed_mov = 0;
 
-ds_queue_enqueue(global.list_chat, "Encontraste la pistola!");
+ds_queue_enqueue(global.list_chat, "Encontraste el taser!");
 ds_queue_enqueue(global.list_chat, "Apunta con click derecho y dispara con click izquierdo.");
 ds_queue_enqueue(global.list_chat, "Presiona 2 para equiparlo.");
 instance_destroy();
