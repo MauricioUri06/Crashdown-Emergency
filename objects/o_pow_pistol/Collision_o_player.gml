@@ -1,6 +1,6 @@
 c_change_weapon("pistol");
 other.has_pistol = 1;
-
+other.taser_charges = other.taser_charges_max
 //texto
 other.get = s_find_pistol;
 other.image_index = 0;

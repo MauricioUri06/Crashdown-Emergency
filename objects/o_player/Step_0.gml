@@ -31,13 +31,17 @@ if(move)
 	}
 	else if(mouse_check_button_pressed(mb_right) and weapon == "pistol")
 	{
-		dir_mov = -1;
+		if(taser_charges <=3 and taser_charges > 0)
+		{
+			taser_charges -= 1
+			alarm[0] = 90;
+			dir_mov = -1;
 		
-		att = 1;
-		move = 0;
+			att = 1;
+			move = 0;
 		
-		c_att();
-		
+			c_att();
+		}
 		
 	}
 	
@@ -57,6 +61,8 @@ if(move)
 }
 
 //pistola -----------------------------
+
+
 if(att and weapon == "pistol")
 {
 	//orientacion hacia la reticula

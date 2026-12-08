@@ -36,5 +36,5 @@
     "path":"sprites/s_inter_mask/s_inter_mask.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

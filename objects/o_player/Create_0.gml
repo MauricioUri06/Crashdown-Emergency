@@ -4,6 +4,9 @@ hp_max = 50;
 hp = hp_max;
 
 has_charge = 0;
+taser_charges_max = 3;
+taser_charges = 0;
+
 // Ataque ----------------------------
 
 att = 0;
