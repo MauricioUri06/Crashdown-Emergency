@@ -1,13 +1,10 @@
-var charged = 0;
+var count = 0;
 with(o_battery)
 {
-	if(battery_id == other.door_id)
-	{
-		charged = charge;
-	} 
+	if(battery_id == other.door_id and charge) count += 1;
 }
 
-if(charged)
+if(count >= charge_target)
 {
 	if(!open)
 	{

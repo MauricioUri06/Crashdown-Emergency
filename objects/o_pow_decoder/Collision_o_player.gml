@@ -1,0 +1,1 @@
+other.has_decoder = 1;

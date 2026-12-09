@@ -10,3 +10,22 @@ else
 {
 	weapon_frame = 0;	
 }
+
+// fundido -----------------
+if(global.fade_dir == 1)
+{
+	if(global.fade < 1)
+	{
+		global.fade += 0.02;
+	}
+}
+else if(global.fade_dir == -1)
+{
+	global.fade -= 0.02;
+	
+	if(global.fade <= 0)
+	{
+		global.fade = 0;
+		global.fade_dir = 0;
+	}
+}

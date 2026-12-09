@@ -17,3 +17,5 @@ switch(o_player.ori)
 		image_xscale = -1;
 	break;
 }
+
+dmg = 10;

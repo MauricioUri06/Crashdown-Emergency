@@ -1,4 +1,24 @@
 
+// DEATH ---------------------
+
+if(hp <= 0 and !dead)
+{
+	dead = 1;
+	move = 0;
+	dir_mov = -1;
+	speed_mov = 0;
+	speed_mov_d = 0;
+	att = 0;
+	invi = 999;
+	alarm[2] = -1;
+	
+	visible = 0;
+	instance_create_depth(x,y,depth-300,o_blood_red);
+
+	alarm[3] = 100;
+	global.fade_dir = 1; // empieza a oscurecer
+}
+
 //movimiento
 if(move)
 {
@@ -33,8 +53,7 @@ if(move)
 	{
 		if(taser_charges <=3 and taser_charges > 0)
 		{
-			taser_charges -= 1
-			alarm[0] = 90;
+			
 			dir_mov = -1;
 		
 			att = 1;
@@ -88,13 +107,48 @@ if(att and weapon == "pistol")
 		}
 	}
 	
+	
 	if(mouse_check_button_pressed(mb_left))
 	{
-		image_index = 0;
-		image_speed = 1;
-		obj = instance_create_layer(x, y, "Instances", o_bullet);
-		obj.direction = point_direction(x, y, o_reticle.x, o_reticle.y);
-		obj.image_angle = obj.direction;
+		if(canShoot and taser_charges > 0)
+		{
+			image_index = 0;
+			image_speed = 1;
+			//punta de la pistola segun la orientacion
+			switch(ori)
+			{
+				case 0:
+					bx = x + 76;
+					by = y - 23;
+				break;
+				
+				case 90:
+					bx = x + 35;
+					by = y - 52;
+				break;
+				
+				case 180:
+					bx = x - 76;
+					by = y - 23;
+				break;
+				
+				case 270:
+					bx = x - 35;
+					by = y + 35;
+				break;
+			}
+			
+			obj = instance_create_layer(bx, by, "Instances", o_bullet);
+			obj.direction = point_direction(bx, by, o_reticle.x, o_reticle.y);
+			obj.image_angle = obj.direction;
+			
+			instance_create_depth(bx,by,depth-300,o_spark_taser);
+			
+			taser_charges -= 1;
+			canShoot = 0;
+			alarm[1] = 15;
+			alarm[0] = 90;
+		}
 	}
 	
 	if(mouse_check_button_released(mb_right))

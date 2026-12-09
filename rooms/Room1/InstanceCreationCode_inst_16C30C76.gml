@@ -1,1 +1,0 @@
-battery_id = "B2";

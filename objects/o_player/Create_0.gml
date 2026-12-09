@@ -7,6 +7,8 @@ has_charge = 0;
 taser_charges_max = 3;
 taser_charges = 0;
 
+has_decoder = 0;
+
 // Ataque ----------------------------
 
 att = 0;
@@ -14,6 +16,7 @@ weapon = "";
 has_sword = 0;
 has_pistol = 0;
 get = noone;
+canShoot = 1;
 
 s_att_up = noone;
 s_att_right = noone;

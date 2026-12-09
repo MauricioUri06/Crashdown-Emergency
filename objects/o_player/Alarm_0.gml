@@ -1,3 +1,4 @@
+///@description recharge
 taser_charges += 1;
 
 if(taser_charges > taser_charges_max)
