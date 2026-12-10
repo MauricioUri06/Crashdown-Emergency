@@ -45,7 +45,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"Crashdown Emergency",
   "resources":[
@@ -86,6 +86,7 @@
     {"id":{"name":"Lab","path":"rooms/Lab/Lab.yy",},},
     {"id":{"name":"Level1","path":"rooms/Level1/Level1.yy",},},
     {"id":{"name":"Lobby","path":"rooms/Lobby/Lobby.yy",},},
+    {"id":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
     {"id":{"name":"c_att","path":"scripts/c_att/c_att.yy",},},
     {"id":{"name":"c_change_weapon","path":"scripts/c_change_weapon/c_change_weapon.yy",},},
     {"id":{"name":"c_check_used","path":"scripts/c_check_used/c_check_used.yy",},},
@@ -121,6 +122,7 @@
     {"id":{"name":"s_hud","path":"sprites/s_hud/s_hud.yy",},},
     {"id":{"name":"s_inter_mask","path":"sprites/s_inter_mask/s_inter_mask.yy",},},
     {"id":{"name":"s_medkit","path":"sprites/s_medkit/s_medkit.yy",},},
+    {"id":{"name":"s_menu","path":"sprites/s_menu/s_menu.yy",},},
     {"id":{"name":"s_pistol_down","path":"sprites/s_pistol_down/s_pistol_down.yy",},},
     {"id":{"name":"s_pistol_right","path":"sprites/s_pistol_right/s_pistol_right.yy",},},
     {"id":{"name":"s_pistol_up","path":"sprites/s_pistol_up/s_pistol_up.yy",},},
@@ -170,6 +172,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
     {"roomId":{"name":"Lobby","path":"rooms/Lobby/Lobby.yy",},},
     {"roomId":{"name":"Lab","path":"rooms/Lab/Lab.yy",},},
     {"roomId":{"name":"Level1","path":"rooms/Level1/Level1.yy",},},

@@ -1,2 +1,2 @@
-door_id = "B2"
+door_id = "S6"
 charge_target = 1;
