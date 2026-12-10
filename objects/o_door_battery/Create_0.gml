@@ -3,4 +3,4 @@ open = 0;
 door_id = noone;
 charge_target = 1;
 
-depth = -(y+71)
+depth = -(y+71);

@@ -4,6 +4,7 @@ if(other.object_index == o_bullet)
 	if(stunned == 0)
 	{
 		instance_create_depth(x,y,depth-300,o_spark_taser);
+		audio_play_sound(snd_taser_enemy, 1, false);
 	}
 	
 	stunned = 1;
@@ -25,4 +26,5 @@ else if(invi == 0 and other.dmg != 0)
 	alarm[0] = -1;
 	
 	instance_create_depth(x,y,depth-300,o_blood_acid);
+	audio_play_sound(snd_machete_flesh, 1, false);
 }

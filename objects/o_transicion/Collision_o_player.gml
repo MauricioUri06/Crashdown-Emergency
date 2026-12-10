@@ -8,4 +8,5 @@ if(global.fade_dir == 0)
 	o_player.speed_mov = 0;
 	
 	alarm[0] = 50;
+	audio_play_sound(snd_steps, 1, false);
 }

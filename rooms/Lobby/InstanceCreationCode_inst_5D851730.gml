@@ -1,0 +1,1 @@
+text = "PUENTE DE COMANDO"

@@ -8,7 +8,7 @@
     "TileSerialiseData":[],
   },
   "name":"t_ship_decoraciones",
-  "out_columns":7,
+  "out_columns":8,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
@@ -34,5 +34,5 @@
   "tileWidth":96,
   "tilexoff":0,
   "tileyoff":0,
-  "tile_count":48,
+  "tile_count":72,
 }

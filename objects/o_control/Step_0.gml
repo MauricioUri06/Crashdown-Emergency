@@ -1,14 +1,14 @@
-if(o_player.weapon = "sword")
+if(o_player.weapon == "sword")
 {
-	weapon_frame = 1
+	weapon_frame = 1;
 }
-else if(o_player.weapon = "pistol")
+else if(o_player.weapon == "pistol")
 {
-	weapon_frame = 2
+	weapon_frame = 2;
 }
 else
 {
-	weapon_frame = 0;	
+	weapon_frame = 0;
 }
 
 // fundido -----------------

@@ -1,0 +1,5 @@
+string1 = "Ultima Entrada:"
+string2 = "Intente redistribuir la energia los sistemas que no son absolutamente necesarios pero no es suficiente. La unica forma de salvar la estacion es redistribuyendo la energia de este modulo y del laboratorio al principal."
+string3 = "Pero eso causaria que ambos modulos se desacoplen de la estacion. Dejando a quien lo haga varado en el espacio a esperar a que se le acabe el oxigeno. Pero no me quedan las fuerzas suficientes para ir a los generadores."
+string4 = "Y pasar honesto, creo que tampoco hubiese tenido el coraje de hacerlo. Quedar perdido en el espacio, esperar lentamente hasta que se acabe el oxigeno, suena simplemente espantoso." 
+string5 = "Debi haber tomado la capsula de escape cuando tuve la chance y salvarme a mi mismo."

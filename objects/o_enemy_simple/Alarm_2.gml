@@ -1,3 +1,3 @@
-///@description stun time
+/// @description Stun
 
 stunned = 0;

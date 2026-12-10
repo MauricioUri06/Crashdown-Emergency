@@ -1,4 +1,4 @@
-///@description Respawn
+/// @description Respawn
 
 room_restart();
 x = xstart;
@@ -12,4 +12,3 @@ invi = 0;
 move = 1;
 dead = 0;
 visible = 1;
-//ds_list_clear(global.list_used);

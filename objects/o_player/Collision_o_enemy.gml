@@ -11,5 +11,6 @@ if(invi == 0 and other.dmg != 0 and other.dying == 0)
 	alarm[2] = 15;
 	
 	instance_create_depth(x,y,depth-300,o_blood_red);
+	audio_play_sound(snd_player_hurt, 1, false);
 	
 }

@@ -1,18 +1,16 @@
-var charged = 0;
-with(o_battery)
+var count = 0;
+with(o_decoder_panel)
 {
-	if(battery_id == other.door_id)
-	{
-		charged = charge;
-	} 
+	if(target_id == other.door_id and solved) count += 1;
 }
 
-if(charged)
+if(count >= charge_target)
 {
 	if(!open)
 	{
 		image_speed = 1;
 		open = 1;
+		audio_play_sound(snd_door, 1, false);
 	}
 }
 else
@@ -21,5 +19,6 @@ else
 	{
 		image_speed = -1;
 		open = 0;
+		audio_play_sound(snd_door, 1, false);
 	}
 }

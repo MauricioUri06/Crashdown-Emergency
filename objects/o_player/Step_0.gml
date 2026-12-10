@@ -1,4 +1,3 @@
-
 // DEATH ---------------------
 
 if(hp <= 0 and !dead)
@@ -51,7 +50,7 @@ if(move)
 	}
 	else if(mouse_check_button_pressed(mb_right) and weapon == "pistol")
 	{
-		if(taser_charges <=3 and taser_charges > 0)
+		if(taser_charges > 0)
 		{
 			
 			dir_mov = -1;
@@ -81,7 +80,6 @@ if(move)
 
 //pistola -----------------------------
 
-
 if(att and weapon == "pistol")
 {
 	//orientacion hacia la reticula
@@ -107,10 +105,9 @@ if(att and weapon == "pistol")
 		}
 	}
 	
-	
 	if(mouse_check_button_pressed(mb_left))
 	{
-		if(canShoot and taser_charges > 0)
+		if(can_shoot and taser_charges > 0)
 		{
 			image_index = 0;
 			image_speed = 1;
@@ -143,9 +140,10 @@ if(att and weapon == "pistol")
 			obj.image_angle = obj.direction;
 			
 			instance_create_depth(bx,by,depth-300,o_spark_taser);
+			audio_play_sound(snd_taser, 1, false);
 			
 			taser_charges -= 1;
-			canShoot = 0;
+			can_shoot = 0;
 			alarm[1] = 15;
 			alarm[0] = 90;
 		}
@@ -289,7 +287,6 @@ o_inter_mask.image_angle = ori;
 
 mask_index = s_player_mask;
 
-
 //Control ----------------------
 if(invi > 0)
 {
@@ -301,4 +298,4 @@ else
 	image_alpha = 1;
 }
 
-depth = - (y+20);
+depth = -(y+20);

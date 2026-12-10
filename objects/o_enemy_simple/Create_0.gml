@@ -1,15 +1,15 @@
 // STATS ----------------
 
 hp = 30;
-dmg = 20;
+dmg = 0; // no hace daño al tocarlo, solo el proyectil
 stunned = 0;
 
 speed_max = 4;
 wait_time = 20;
 stun_time = 120;
 
-range = 250; 
-range_view = 600; 
+range = 250;
+range_view = 600;
 shoot_time_min = 120; // 2 segundos
 shoot_time_max = 240; // 4 segundos
 

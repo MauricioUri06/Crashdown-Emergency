@@ -1,11 +1,14 @@
+/// @description Interact
+
 if(!open)
 {
-	 image_speed = 1;
-	 open = 1;
+	image_speed = 1;
+	open = 1;
+	audio_play_sound(snd_door, 1, false);
 }
 else
 {
 	image_speed = -1;
 	open = 0;
+	audio_play_sound(snd_door, 1, false);
 }
- 

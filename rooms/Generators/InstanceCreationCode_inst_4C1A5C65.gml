@@ -1,0 +1,1 @@
+text = "Capsulas de Escape"

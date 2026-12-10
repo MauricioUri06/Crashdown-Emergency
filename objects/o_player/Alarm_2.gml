@@ -1,4 +1,4 @@
-///@description reset control
+/// @description Reset Control
 
 move = 1;
 dir_mov = -1;

@@ -1,7 +1,7 @@
 // STATS ----------------
 
-speed = 7; 
-dmg = 10; 
+speed = 7;
+dmg = 10;
 
 // Control -------------
 

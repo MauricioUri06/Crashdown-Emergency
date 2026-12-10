@@ -1,4 +1,3 @@
-
 s_screen = -1;
 chat = "";
 

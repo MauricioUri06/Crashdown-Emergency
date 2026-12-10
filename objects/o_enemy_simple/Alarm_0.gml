@@ -45,6 +45,12 @@ else if(distance <= range)
 	obj.direction = point_direction(x, y, o_player.x, o_player.y);
 	obj.image_angle = obj.direction;
 	
+	// rugido (no siempre)
+	if(irandom(2) == 0)
+	{
+		audio_play_sound(snd_alien_roar, 1, false);
+	}
+	
 	alarm[0] = irandom_range(shoot_time_min, shoot_time_max);
 }
 else

@@ -1,2 +1,3 @@
-///@description reload
-canShoot = 1;
+/// @description Reload
+
+can_shoot = 1;

@@ -10,10 +10,9 @@ if(invi == 0 and other.dmg != 0)
 		is_hit = 1;
 		alarm[1] = hit_time;
 		alarm[0] = -1;
-		alarm[2] = stun_time;
 		
 		instance_create_depth(x,y,depth-300,o_blood_acid);
+		audio_play_sound(snd_machete_flesh, 1, false);
 	}
-	
 	
 }

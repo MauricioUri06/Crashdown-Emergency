@@ -1,6 +1,6 @@
 // hud -----------------
 var hx = 16;
-var hy = 16;
+var hy = display_get_gui_height() - 112 - 16;   // abajo a la izquierda (112 = alto de s_hud)
 draw_sprite(s_hud, 0, hx, hy);
 
 if(o_player.hp > 0)
@@ -12,7 +12,14 @@ draw_sprite(s_hud_weapon, weapon_frame, hx + 14, hy + 18);   // 0 nada, 1 machet
 draw_sprite(s_hud_battery, o_player.has_charge, hx + 166, hy + 54);
 for(var i = 0; i < 3; i++)
 {
-	draw_sprite(s_hud_taser, (i < o_player.taser_charges), hx + 282 + i * 44, hy + 56);
+	if(i < o_player.taser_charges)
+	{
+		draw_sprite(s_hud_taser, 1, hx + 282 + i * 44, hy + 56);
+	}
+	else
+	{
+		draw_sprite(s_hud_taser, 0, hx + 282 + i * 44, hy + 56);
+	}
 }
 
 // fundido -----------------

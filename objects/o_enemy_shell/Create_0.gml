@@ -1,12 +1,14 @@
 // STATS ----------------
 
 hp = 50;
-dmg = 15;
+dmg = 20;
 stunned = 0;
 
-speed_max = 2;
+speed_max = 3;
 wait_time = 20;
 stun_time = 120;
+
+range_view = 400;
 
 // Control -------------
 
